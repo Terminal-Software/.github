@@ -1,55 +1,50 @@
-# Hi there 👋 Welcome to Terminal Software
+# Welcome to Terminal Software
 
-We are **Terminal Software**, an indie game development studio creating immersive, story-driven experiences inspired by classics like *GoldenEye*, *Thief*, *Half-Life*, and *Perfect Dark*. Our focus is on building **first-person stealth immersive sims** with modern mechanics, cyberpunk themes, and innovative gameplay.
+Terminal Software is an independent game development studio focused on building immersive, systems-driven experiences inspired by classic titles such as *GoldenEye*, *Thief*, *Half-Life*, and *Perfect Dark*. Our work centers on first-person stealth immersive sims and mechanically focused games with modern systems, cyberpunk themes, and deliberate, player-driven gameplay.
 
----
+Our projects emphasize strong fundamentals, procedural systems, and intentional design over feature sprawl.
 
-## 🌐 What We Do
+## Projects
 
-* 🎮 Develop high-quality PC/console games in **Unity** with custom systems in **C#**.
-* 🖌️ Create assets and textures using **Blender** and modern 3D workflows.
-* 🧠 Explore **AI-driven mechanics** and advanced systems design.
-* 📦 Build tools, frameworks, and pipelines that support game development at scale.
+### ArmHustler
+**ArmHustler** is a mechanically focused arm-wrestling game built around procedural animation, Bézier-driven motion, and skill-based gameplay systems. The game emphasizes physicality, timing, and tension, drawing inspiration from classic arcade design while leveraging modern Unity tooling and technical animation workflows.
 
----
+### Axon Terminal
+**Axon Terminal** is a narrative-driven, cyberpunk-inspired project exploring systemic gameplay, atmosphere, and player agency. The project focuses on immersive environments, deliberate pacing, and layered mechanics influenced by classic immersive sims and modern systems design.
 
-## 🤝 Contributing
+## What We Do
 
-We welcome contributors who share our passion for immersive sims and indie game development!
-Ways to get involved:
+- Develop high-quality PC and console games in Unity using custom gameplay systems written in C#.
+- Design and implement procedural gameplay mechanics, including animation-driven and physics-informed systems.
+- Create and integrate 3D assets, rigs, and animations using Blender and production-grade technical art workflows.
+- Build internal tools, frameworks, and pipelines that support disciplined, scalable game development.
 
-* 🐛 Reporting issues and suggesting features.
-* 🔧 Submitting pull requests for fixes or improvements.
-* 🎨 Contributing art, sound, or design ideas.
-* 📖 Helping improve our documentation.
+## Repositories
 
-Please check our [Contribution Guidelines](CONTRIBUTING.md) before getting started.
+Terminal Software’s development repositories are currently private.  
+This repository serves as a public-facing overview of the studio, its projects, and its development philosophy.
 
----
+Selected tools, documentation, or repositories may be opened publicly in the future as projects mature.
 
-## 📚 Resources
+## Contributing
 
-* 📖 [Docs](./docs) – Project documentation, FAQs, and developer guides.
-* 🎮 [Website](https://www.terminalsoftware.com) *(coming soon)* – Learn more about our games.
-* 💬 [Community](#) *(planned)* – Join discussions, share feedback, and collaborate.
+While our core development repositories are private, we welcome discussion, feedback, and collaboration opportunities. If you are interested in contributing, partnering, or learning more about our work, please reach out through the channels listed below.
 
----
+## Resources
 
-## ✨ Fun Facts
+- Website: https://terminalsoftware.gg  
+- Documentation: Public technical notes and project overviews (as available)  
+- Community: Planned for future release
 
-* 🚀 We started as a small team experimenting with immersive stealth mechanics.
-* 🕶️ Our flagship game is set in a **cyberpunk Lockheed Martin underground facility**.
-* 🍳 Most of our brainstorming happens over strong coffee and late-night coding sessions.
+## Studio Background
 
----
+Terminal Software began as a small team experimenting with stealth-focused mechanics and systemic gameplay. The studio prioritizes strong fundamentals, intentional design, and production discipline, with an emphasis on gameplay that rewards mastery and player agency.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-* **Engine**: Unity (C#)
-* **3D Tools**: Blender, Meshy.ai
-* **Collaboration**: GitHub, Slack
-* **Design**: Miro
-
----
-
-> At Terminal Software, we believe games are not just entertainment they are **immersive worlds where systems, story, and player agency intertwine**.
+- Game Engine: Unity (C#)
+- 3D & Technical Art: Blender
+- Version Control & Collaboration: GitHub
+- Design & Planning: Miro
+- Collaboration & Communication: Slack
+- Productivity & Workspace: Google Workspace
